@@ -10,7 +10,7 @@ The study examines how crystal orientation and nominal porosity affect the mecha
 | --- | --- |
 | `nep.txt` | Trained neuroevolution potential (NEP) used in the molecular dynamics simulations reported in the manuscript. |
 | `<angle>deg_pore_nominal_<porosity>pct.xyz` | Fifteen TATB single-crystal configurations covering three loading orientations (0°, 45°, and 90°) and five nominal porosities (0%, 2%, 5%, 10%, and 15%). The 0% configurations are the pore-free references. |
-| `Code.ipynb` | Python notebook for post-processing and plotting, including potential-fit parity plots, stress–strain curves, peak-stress comparisons, and pore-volume evolution. |
+| `Code.ipynb` | Python notebook for post-processing and plotting, including potential-fit parity plots, stress–strain curves, peak-stress comparisons, and pore-volume evolution, _etc_. |
 
 ## Structure filenames
 
